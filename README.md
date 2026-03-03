@@ -1,55 +1,34 @@
 # 👋 欢迎, Welcome, Bienvenida, Bienvenue, いらっしゃいませ, Receber, Добро пожаловать, 환영합니다, მოგესალმებით, مرحباً, Ласкаво просимо, Bem-vindo, வணக்கம்
 
-![VISITOR](https://komarev.com/ghpvc/?username=liunnn1994&label=VISITOR) ![Javascript Badge](https://img.shields.io/badge/javascript-gray?logo=javascript) ![Node.js Badge](https://img.shields.io/badge/Node.js-gray?logo=node.js) ![Go Badge](https://img.shields.io/badge/go-gray?logo=go)
+![VISITOR](https://komarev.com/ghpvc/?username=liunnn1994&label=VISITOR) ![Javascript Badge](https://img.shields.io/badge/javascript-gray?logo=javascript) ![Typecript Badge](https://img.shields.io/badge/typescript-gray?logo=typescript) ![Node.js Badge](https://img.shields.io/badge/Node.js-gray?logo=node.js) ![Go Badge](https://img.shields.io/badge/go-gray?logo=go)
 
-![](./header.png) 
+![](./header.png)
 
-I'm **Liu Nian** , a front end development engineer from **the Black Dragon River 🐉** *:D* , China.
+I'm **Norris Lau aka Nord (Chinese name: Liu Nian)** , a front end development engineer from **the Black Dragon River 🐉** _:D_ , China. Now i'm living in Beijing.
 
 **Contact**
+
 - ![E-mail](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/email.svg) [liunian@2077tech.com](mailto:liunian@2077tech.com)
 - ![GitHub](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/github.svg) [GitHub](https://github.com/liunnn1994)
-- ![Blog](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/blog.svg) [Persional Page](https://www.2077tech.com)
+- ![Blog](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/blog.svg) [Persional Page](https://liunian.js.org)
 
-
-
-<br/>
-<img width="80%" align="center" src="https://github-readme-stats.vercel.app/api?username=liunnn1994&include_all_commits=true" />
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
-
-##  Work Experience
+## Work Experience
 
 > since 2016
 
-| Company 💼 | Tenure ⏱️ | Responsibilities 👔 |
-|----|----|----|
-| [NavInfo Co.,Ltd](https://www.navinfo.com/) | 2021 - now | Front-End Architecter/Leader |
-| [KEEPSOFT](http://www.keepsoft.net/) | 2019 - 2021 | Front-End Developer |
-| [GXD](http://cindata.cn/) | 2018 - 2019 | Front-End Developer |
-| [Neusoft](https://www.neusoft.com/) | 2016 - 2018 | Front-End Developer |
+| Company 💼                                  | Tenure ⏱️   | Responsibilities 👔          |
+| ------------------------------------------- | ----------- | ---------------------------- |
+| [NavInfo Co.,Ltd](https://www.navinfo.com/) | 2021 - now  | Front-End Architecter/Leader |
+| [KEEPSOFT](http://www.keepsoft.net/)        | 2019 - 2021 | Front-End Developer          |
+| [GXD](http://cindata.cn/)                   | 2018 - 2019 | Front-End Developer          |
+| [Neusoft](https://www.neusoft.com/)         | 2016 - 2018 | Front-End Developer          |
 
+## Skills
 
-##  Skills
-
-<img width="300px" align="right" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=liunnn1994" />
-
-- 💻 Client: HTML, CSS,  JavaScript, TypeScript
+- 💻 Client: HTML, CSS, JavaScript, TypeScript, Flutter
 - 🖥️ Server: Node.JS, Deno, Bun, GoLang, Python
-- 🖊️ Design: PhotoShop, Illustrator, After Effects
-- 🏳️‍🌈 Others: Electron, Quasar...
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+- 🖊️ Design: PhotoShop, Illustrator, After Effects, Capcut, AI (e.g., Nano Banana)
+- 🏳️‍🌈 Others: Electron, Tauri...
 
 ## As Committer
 
@@ -65,8 +44,125 @@ I'm **Liu Nian** , a front end development engineer from **the Black Dragon Rive
     <img height="64" src="https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/Ant%20Design%20Vue.png">
 </a>
 
-----------
+---
 
-> Talk is cheap. Show me the code. *<sup>[Linus Torvalds - 2000](https://lkml.org/lkml/2000/8/25/132)</sup>*
+> Talk is cheap. Show me the code. _<sup>[Linus Torvalds - 2000](https://lkml.org/lkml/2000/8/25/132)</sup>_
 
-![profile](https://github-profile-trophy.vercel.app/?username=liunnn1994&theme=flat&column=7&margin-w=10)
+<table align="center">
+      <tbody>
+        <tr>
+          <td colspan="3">
+            <a href="https://github.com/anuraghazra/github-readme-stats">
+              <picture>
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    https://github-readme-stats-mirror.vercel.app/api?username=liunnn1994&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&number_format=long
+                  "
+                />
+                <img
+                  height="100%"
+                  src="https://github-readme-stats-mirror.vercel.app/api?username=liunnn1994&show_icons=true&hide_border=true&bg_color=00000000&number_format=long"
+                />
+              </picture>
+            </a>
+          </td>
+          <td colspan="3">
+            <a
+              href="https://github.com/denvercoder1/github-readme-streak-stats"
+            >
+              <picture>
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    https://github-readme-streak-stats-mirror.vercel.app/?user=liunnn1994&mode=weekly&theme=dark&hide_border=true&background=00000000
+                  "
+                />
+                <img
+                  height="100%"
+                  src="https://github-readme-streak-stats-mirror.vercel.app/?user=liunnn1994&mode=weekly&hide_border=true&background=00000000"
+                />
+              </picture>
+            </a>
+          </td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr>
+          <td colspan="2">
+            <a
+              href="https://github.com/vn7n24fzkq/github-profile-summary-cards"
+            >
+              <picture>
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    http://github-profile-summary-cards-mirror.vercel.app/api/cards/repos-per-language?username=liunnn1994&theme=nord_dark&border_color=0000&bg_color=0000
+                  "
+                />
+                <img
+                  height="100%"
+                  src="http://github-profile-summary-cards-mirror.vercel.app/api/cards/repos-per-language?username=liunnn1994&theme=nord_bright&border_color=0000&bg_color=0000"
+                />
+              </picture>
+            </a>
+          </td>
+          <td colspan="2">
+            <a
+              href="https://github.com/vn7n24fzkq/github-profile-summary-cards"
+            >
+              <picture>
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    http://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=liunnn1994&theme=nord_dark&border_color=0000&bg_color=0000
+                  "
+                />
+                <img
+                  height="100%"
+                  src="http://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=liunnn1994&theme=nord_bright&border_color=0000&bg_color=0000"
+                />
+              </picture>
+            </a>
+          </td>
+          <td colspan="2">
+            <a
+              href="https://github.com/vn7n24fzkq/github-profile-summary-cards"
+            >
+              <picture>
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    http://github-profile-summary-cards-mirror.vercel.app/api/cards/productive-time?username=liunnn1994&utcOffset=8&theme=nord_dark&border_color=0000&bg_color=0000
+                  "
+                />
+                <img
+                  height="100%"
+                  src="http://github-profile-summary-cards-mirror.vercel.app/api/cards/productive-time?username=liunnn1994&utcOffset=8&theme=nord_bright&border_color=0000&bg_color=0000"
+                />
+              </picture>
+            </a>
+          </td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr>
+          <td colspan="6">
+            <a href="https://github.com/ryo-ma/github-profile-trophy">
+              <picture>
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    https://github-profile-trophy-mirror.vercel.app/?username=liunnn1994&theme=darkhub&no-bg=true&no-frame=true&row=1&column=6&margin-w=15
+                  "
+                />
+                <img
+                  width="100%"
+                  src="https://github-profile-trophy-mirror.vercel.app/?username=liunnn1994&no-bg=true&no-frame=true&row=1&column=6&margin-w=15"
+                />
+              </picture>
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
