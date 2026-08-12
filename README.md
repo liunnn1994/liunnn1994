@@ -32,9 +32,11 @@ I'm **Norris Lau aka Nord (Chinese name: Liu Nian)** , a front end development e
 
 ## As Committer
 
-<a href="https://github.com/getify/You-Dont-Know-JS" title="ydkjs"><img alt="ydkjs" height="64" src="https://pbs.twimg.com/profile_images/1222252783329595392/fvSP2P5q_400x400.png"></a>
+<a href="https://github.com/getify/You-Dont-Know-JS" title="You Don't Know JS Yet"><img alt="You Don't Know JS Yet" height="64" src="https://pbs.twimg.com/profile_images/1222252783329595392/fvSP2P5q_400x400.png"></a>
 &nbsp;
 <a href="https://developer.mozilla.org/" title="MDN"><img alt="MDN" height="64" src="https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/mdn.png"></a>
+&nbsp;
+<a href="https://echarts.apache.org/" title="ECharts"><img alt="ECharts" height="64" src="https://avatars.githubusercontent.com/u/47359?s=64&v=4"></a>
 &nbsp;
 <a href="https://element-plus.org/zh-CN/" title="Element Plus"><img alt="Element Plus" height="64" src="https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/element-plus-logo.svg"></a>
 &nbsp;
