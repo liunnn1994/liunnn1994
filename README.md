@@ -1,6 +1,6 @@
 # 👋 欢迎, Welcome, Bienvenida, Bienvenue, いらっしゃいませ, Receber, Добро пожаловать, 환영합니다, მოგესალმებით, مرحباً, Ласкаво просимо, Bem-vindo, வணக்கம்
 
-![VISITOR](https://komarev.com/ghpvc/?username=liunnn1994&label=VISITOR) ![Javascript Badge](https://img.shields.io/badge/javascript-gray?logo=javascript) ![Typecript Badge](https://img.shields.io/badge/typescript-gray?logo=typescript) ![Node.js Badge](https://img.shields.io/badge/Node.js-gray?logo=node.js) ![Go Badge](https://img.shields.io/badge/go-gray?logo=go)
+![VISITOR](https://komarev.com/ghpvc/?username=liunnn1994&label=VISITOR) ![Javascript Badge](https://img.shields.io/badge/javascript-gray?logo=javascript) ![Typecript Badge](https://img.shields.io/badge/typescript-gray?logo=typescript) ![Vue Badge](https://img.shields.io/badge/vue-gray?logo=vue.js) ![Node.js Badge](https://img.shields.io/badge/Node.js-gray?logo=node.js) ![Go Badge](https://img.shields.io/badge/go-gray?logo=go) ![Rust Badge](https://img.shields.io/badge/rust-gray?logo=rust)
 
 ![](./header.png)
 
