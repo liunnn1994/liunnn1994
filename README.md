@@ -4,7 +4,7 @@
 
 ![](./header.png)
 
-I'm **Norris Lau aka Nord (Chinese name: Liu Nian)** , a front end development engineer from **the Black Dragon River 🐉** _:D_ , China. Now i'm living in Beijing.
+I'm **Norris Lau aka Nord (Chinese name: Liu Nian)** , a Full-Stack Developer from **the Black Dragon River 🐉** _:D_ , China. Now i'm living in Beijing.
 
 **Contact**
 
