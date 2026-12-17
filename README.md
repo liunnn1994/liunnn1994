@@ -9,6 +9,7 @@ I'm **Norris Lau aka Nord (Chinese name: Liu Nian)** , a Full-Stack Developer fr
 **Contact**
 
 - ![E-mail](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/email.svg) [liunian@2077tech.com](mailto:liunian@2077tech.com)
+- ![Bot](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/bot.svg) [Bot](mailto:norris.lau@dotmail.com)
 - ![GitHub](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/github.svg) [GitHub](https://github.com/liunnn1994)
 - ![Blog](https://raw.githubusercontent.com/liunnn1994/liunnn1994/master/blog.svg) [Persional Page](https://liunian.js.org)
 
